@@ -1,4 +1,4 @@
 # Diagramas generales
 
 ## Diagrama de clases
-![Modelo entidad relación]()
+![Modelo entidad relación](ER.png)
